@@ -21,9 +21,9 @@ export default function Hero() {
           muted
           loop
           playsInline
-          preload="metadata"
-          initial={reduceMotion ? false : { scale: 1.08, opacity: 0.35 }}
-          animate={reduceMotion ? {} : { scale: 1, opacity: 0.48 }}
+          preload="auto"
+          initial={reduceMotion ? { scale: 1, opacity: 0.62 } : { scale: 1.08, opacity: 0.4 }}
+          animate={reduceMotion ? { scale: 1, opacity: 0.62 } : { scale: 1, opacity: 0.62 }}
           transition={{ duration: 2.2, ease: "easeOut" }}
         >
           <source
