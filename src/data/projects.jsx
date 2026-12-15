@@ -1,11 +1,13 @@
 import project1 from "../assets/projects/projects-1.png";
 import project3 from "../assets/projects/projects-3.png";
+import wedplanPreview from "../../public/wedplan-preview.svg";
 const fitLogPreview = "https://raw.githubusercontent.com/jitudey24/B-14-A06-Fit-Log/main/src/assets/banner.png";
 
 const projects = [
   {
     id: 1,
     title: "WedPlan - Wedding Planning Platform",
+    image: wedplanPreview,
     category: "Full Stack MERN Application",
     technologies: [
       "Next.js",
