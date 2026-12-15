@@ -6,6 +6,7 @@ const projects = [
   {
     id: 1,
     title: "WedPlan - Wedding Planning Platform",
+    image: "/wedplan-preview.svg",
     category: "Full Stack MERN Application",
     technologies: [
       "Next.js",
