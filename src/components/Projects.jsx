@@ -1,5 +1,6 @@
 import Image from "next/image";
 import projects from "../data/projects";
+
 export default function Projects() {
   return (
     <section className="section section-muted" id="projects">
@@ -29,9 +30,7 @@ export default function Projects() {
                     style={{ objectFit: "cover" }}
                   />
                 ) : (
-                  <div className="project-placeholder">
-                    PROJECT / 0{index + 1}
-                  </div>
+                  <div className="project-placeholder">PROJECT / 0{index + 1}</div>
                 )}
                 <span className="project-index">0{index + 1}</span>
               </div>
@@ -45,14 +44,18 @@ export default function Projects() {
                   ))}
                 </div>
                 <div className="project-links">
-                  {project.live ? (
-                    <a href={project.live} target="_blank" rel="noreferrer">
-                      Live demo ↗
-                    </a>
-                  ) : null}
-                  <a href={project.github} target="_blank" rel="noreferrer">
-                    Source code ↗
-                  </a>
+                  {project.live && (
+                    <a href={project.live} target="_blank" rel="noreferrer">Live Demo ↗</a>
+                  )}
+                  {project.frontend && (
+                    <a href={project.frontend} target="_blank" rel="noreferrer">Frontend ↗</a>
+                  )}
+                  {project.backend && (
+                    <a href={project.backend} target="_blank" rel="noreferrer">Backend ↗</a>
+                  )}
+                  {!project.frontend && !project.backend && project.github && (
+                    <a href={project.github} target="_blank" rel="noreferrer">Source Code ↗</a>
+                  )}
                 </div>
               </div>
             </article>
