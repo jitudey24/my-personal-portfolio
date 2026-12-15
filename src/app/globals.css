@@ -303,3 +303,17 @@ button, a { touch-action: manipulation; }
 .project-image{background:#153a2c}
 @media(max-width:850px){.skill-group .skills-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:650px){.skill-groups{gap:34px}.skill-group-heading{align-items:flex-start;flex-direction:column;gap:8px}.skill-group-heading h3{font-size:1.3rem}.skill-group .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Animated developer-video hero details */
+.hero-video{transform-origin:center;will-change:transform,opacity}
+.hero-code-float{position:absolute;z-index:1;display:grid;gap:10px;min-width:260px;padding:17px 20px;border:1px solid rgba(148,163,184,.2);border-radius:14px;background:rgba(9,15,25,.54);box-shadow:0 18px 55px rgba(0,0,0,.2);backdrop-filter:blur(12px);color:rgba(226,232,240,.82);font:500 11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;pointer-events:none}
+.hero-code-float-one{top:22%;right:8%}
+.hero-code-float-two{right:13%;bottom:20%}
+.hero-code-float code{white-space:nowrap}
+.hero-code-float code b{color:#67e8f9;font-weight:700}
+.hero-code-float code i{color:#c4b5fd;font-style:normal}
+.code-float-label{color:#94a3b8;font:700 9px/1 Arial,sans-serif;letter-spacing:.18em}
+@media(max-width:900px){.hero-code-float-one{right:4%;top:15%}.hero-code-float-two{right:5%;bottom:14%}}
+@media(max-width:650px){.hero-code-float{display:none}.hero-video{opacity:.28!important}}
+@media(prefers-reduced-motion:reduce){.hero-code-float{display:none}}

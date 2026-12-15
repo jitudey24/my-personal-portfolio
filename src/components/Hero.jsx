@@ -15,20 +15,42 @@ export default function Hero() {
   return (
     <section className="hero section" id="home">
       <div className="hero-video-layer" aria-hidden="true">
-        <video
+        <motion.video
           className="hero-video"
           autoPlay
           muted
           loop
           playsInline
           preload="metadata"
-          poster="/developer-workspace-poster.jpg"
+          initial={reduceMotion ? false : { scale: 1.08, opacity: 0.35 }}
+          animate={reduceMotion ? {} : { scale: 1, opacity: 0.48 }}
+          transition={{ duration: 2.2, ease: "easeOut" }}
         >
           <source
-            src="https://videos.pexels.com/video-files/3130284/3130284-hd_1920_1080_30fps.mp4"
+            src="https://videos.pexels.com/video-files/5495845/5495845-hd_1920_1080_25fps.mp4"
             type="video/mp4"
           />
-        </video>
+        </motion.video>
+        <motion.div
+          className="hero-code-float hero-code-float-one"
+          aria-hidden="true"
+          animate={reduceMotion ? {} : { y: [0, -12, 0], opacity: [0.42, 0.72, 0.42] }}
+          transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
+        >
+          <span className="code-float-label">FULL-STACK / 001</span>
+          <code><b>const</b> build = <i>() =&gt; "create";</i></code>
+          <code><b>return</b> &lt;Innovation /&gt;;</code>
+        </motion.div>
+        <motion.div
+          className="hero-code-float hero-code-float-two"
+          aria-hidden="true"
+          animate={reduceMotion ? {} : { y: [0, 10, 0], opacity: [0.3, 0.58, 0.3] }}
+          transition={{ duration: 8, repeat: Infinity, ease: "easeInOut", delay: 0.8 }}
+        >
+          <span className="code-float-label">DEPLOYMENT STATUS</span>
+          <code><b>✓</b> build successful</code>
+          <code><b>↗</b> shipping ideas</code>
+        </motion.div>
       </div>
       <div className="hero-glow" aria-hidden="true" />
       <div className="container hero-grid">
